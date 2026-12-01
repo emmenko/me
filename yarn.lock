@@ -3831,6 +3831,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/hast@npm:^3.0.0":
+  version: 3.0.5
+  resolution: "@types/hast@npm:3.0.5"
+  dependencies:
+    "@types/unist": "*"
+  checksum: 5fbeafe4b4cceebe4f1d0be1927febb4c59b6dc66f375cbcb2586524b9bd8b8d44119a498f493d51bdf91e559cca1b23e26fa904135da07f449e95331806f3b6
+  languageName: node
+  linkType: hard
+
 "@types/http-cache-semantics@npm:*":
   version: 4.0.1
   resolution: "@types/http-cache-semantics@npm:4.0.1"
@@ -7584,7 +7593,7 @@ __metadata:
     gatsby-remark-images: 5.11.0
     gatsby-source-filesystem: 3.14.0
     gatsby-transformer-sharp: 3.14.0
-    hast-util-heading: 1.0.5
+    hast-util-heading: 3.0.0
     lodash.kebabcase: 4.1.1
     parse5: 6.0.1
     prettier: 2.4.1
@@ -10572,19 +10581,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hast-util-heading@npm:1.0.5":
-  version: 1.0.5
-  resolution: "hast-util-heading@npm:1.0.5"
+"hast-util-heading@npm:3.0.0":
+  version: 3.0.0
+  resolution: "hast-util-heading@npm:3.0.0"
   dependencies:
-    hast-util-is-element: ^1.1.0
-  checksum: 7dbaa4bf8b3ec41781435e3c26212b5c8f03fe5c1999c204b890451ccea279eaef5cb912ba07deb05dffebecc2b40522f7b0cc24084f3be8580d49870328dad9
+    "@types/hast": ^3.0.0
+    hast-util-is-element: ^3.0.0
+  checksum: 50ba278a5b06c5c5b97e499745561929fc507f979ea06ad1c4d2102cc5f85c81e19a10f5a381378825698ca615e6f3d0cc99e196dc5914d80cb7e3065a6cad22
   languageName: node
   linkType: hard
 
-"hast-util-is-element@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "hast-util-is-element@npm:1.1.0"
-  checksum: 30fad3f65e7ab2f0efd5db9e7344d0820b70971988dfe79f62d8447598b2a1ce8a59cd4bfc05ae0d9a1c451b9b53cbe1023743d7eac764d64720b6b73475f62f
+"hast-util-is-element@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "hast-util-is-element@npm:3.0.0"
+  dependencies:
+    "@types/hast": ^3.0.0
+  checksum: 82569a420eda5877c52fdbbdbe26675f012c02d70813dfd19acffdee328e42e4bd0b7ae34454cfcbcb932b2bedbd7ddc119f943a0cfb234120f9456d6c0c4331
   languageName: node
   linkType: hard
 
