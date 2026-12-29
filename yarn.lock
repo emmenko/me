@@ -10345,10 +10345,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphql@npm:^15.4.0":
-  version: 15.7.2
-  resolution: "graphql@npm:15.7.2"
-  checksum: eacb746e2981d0c346ef7365601873963af5356f64ce4d890ab89d213c67bf5bc1ae957b93c3902198798774c842b55dff219f38bad858691765e4debc265750
+"graphql@npm:^17.0.0":
+  version: 17.2.0
+  resolution: "graphql@npm:17.2.0"
+  checksum: fec9ccbb0162281d11dbe0be12a5dec76aeff5ba902f530b985c7868665fc11c94a0238f6935e2c39097dba2b6f0074b3d2fa3e5dcf18196cb3426231cfe71f2
   languageName: node
   linkType: hard
 
